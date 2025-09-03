@@ -141,8 +141,4 @@ python calculator_plus.py
 ## License
 This project is for educational purposes and does not have a specific license.
 
-## Get in Touch
-Have any questions or suggestions? I'd love to hear from you! Feel free to reach out:<br>
-📧 Email: tanujbhatia0001@gmail.com<br>
-Looking forward to connecting! 🚀
 
